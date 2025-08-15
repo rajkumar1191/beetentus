@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Recruit Client Expo 53 Full",
+    "slug": "recruit-client-expo-53-full",
+    "scheme": "recruitclient",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "sdkVersion": "53.0.0",
+    "platforms": ["ios", "android", "web"],
+    "updates": { "fallbackToCacheTimeout": 0 },
+    "assetBundlePatterns": ["**/*"]
+  }
+}
